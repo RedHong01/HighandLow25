@@ -1,0 +1,797 @@
+fileFormatVersion: 2
+guid: d88f93d54e0f2364180897dff35376c6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_0"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 676
+        width: 341
+        height: 630
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f015f2f73b1a3543a18c2e885289fae
+      internalID: 896689169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_1"
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 676
+        width: 341
+        height: 609
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0022fad46109bf34d952905061d58000
+      internalID: 1588815153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_2"
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 676
+        width: 340
+        height: 630
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b12e6356253b4aa419d1630f6a636040
+      internalID: 1882265470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_3"
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 676
+        width: 341
+        height: 639
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5acc9d4d082d3644f80cde1b2c012c83
+      internalID: -1549976136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_4"
+      rect:
+        serializedVersion: 2
+        x: 3414
+        y: 45
+        width: 450
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f01ae864238a04da591e692e02a1d2
+      internalID: -17133568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_5"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 38
+        width: 411
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1453f736457afed499cd73dbdd2ff389
+      internalID: 1385854705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_6"
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 34
+        width: 438
+        height: 532
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ddeefe5ff76454e9e017c582d9607d
+      internalID: 608934411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_7"
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 34
+        width: 360
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea379827ca5eab418b73792a4861b19
+      internalID: -644561520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_8"
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 26
+        width: 309
+        height: 560
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71b665467c860cd4c8bf18be7bcd33fc
+      internalID: 899019399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_9"
+      rect:
+        serializedVersion: 2
+        x: 2786
+        y: 34
+        width: 349
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c510c7fba93188643a8e3610705aeae9
+      internalID: 1133201150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_10"
+      rect:
+        serializedVersion: 2
+        x: 3876
+        y: 367
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c20e67e6f9c4047479f0e29a65a95555
+      internalID: 2092421446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_11"
+      rect:
+        serializedVersion: 2
+        x: 4146
+        y: 38
+        width: 408
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb08dae2cf5ed6a4696f4f6989749677
+      internalID: 527681125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_12"
+      rect:
+        serializedVersion: 2
+        x: 4857
+        y: 34
+        width: 438
+        height: 532
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86250adc57af8984e85e6f11a289e912
+      internalID: 1675448705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_13"
+      rect:
+        serializedVersion: 2
+        x: 5546
+        y: 34
+        width: 363
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84d7a03217b698042916af47ba8d7bb1
+      internalID: -684164864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_14"
+      rect:
+        serializedVersion: 2
+        x: 6194
+        y: 26
+        width: 312
+        height: 560
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ae0b1494c46a0941b5eb6039a9c8234
+      internalID: -1762572779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_15"
+      rect:
+        serializedVersion: 2
+        x: 6824
+        y: 34
+        width: 349
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8f109baad1993b4d8a3fae654c69425
+      internalID: 1603996980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_16"
+      rect:
+        serializedVersion: 2
+        x: 7456
+        y: 45
+        width: 450
+        height: 548
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52ed153fad9d2e742ad8e0921d3aeb38
+      internalID: -193721880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_17"
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 341
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1870a4bd07441147aeb4e71e816f309
+      internalID: 778484903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_18"
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 308
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74fca7895d4f6b148a0fa36f16edbcea
+      internalID: -1696934361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_19"
+      rect:
+        serializedVersion: 2
+        x: 5896
+        y: 308
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6d242f9c62152489ea5f3436ea35a1
+      internalID: -1557005953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_20"
+      rect:
+        serializedVersion: 2
+        x: 3948
+        y: 218
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509f65093c210464a9aef47702de4cf7
+      internalID: -1963540320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_21"
+      rect:
+        serializedVersion: 2
+        x: 3909
+        y: 118
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d44546db08af28c4a94fad6161190849
+      internalID: 731810325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_22"
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 18
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 292e60f872e980a43b637b8e9553d506
+      internalID: 601569355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_23"
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 18
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff0695c739444f74b998963e28f9b759
+      internalID: -64303171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_24"
+      rect:
+        serializedVersion: 2
+        x: 2458
+        y: 20
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9e96a9ca1f537d4788cf008c45ef54e
+      internalID: 2114043183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_25"
+      rect:
+        serializedVersion: 2
+        x: 4897
+        y: 18
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2094e58922480244486ef2ade4cd7b3f
+      internalID: -1354490142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_26"
+      rect:
+        serializedVersion: 2
+        x: 5567
+        y: 18
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f15f27c9d0c42b04b939e26ffe4f2a08
+      internalID: 48722966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_27"
+      rect:
+        serializedVersion: 2
+        x: 6501
+        y: 20
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf47caf90fca694fbd5ec539277ddaa
+      internalID: -1199086311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_28"
+      rect:
+        serializedVersion: 2
+        x: 3795
+        y: 0
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10cca00208c256d44bea327311633843
+      internalID: 1209421928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b40ffa1c6acd7c64396fb2bc46edbe19
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_0": 896689169
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_1": 1588815153
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_10": 2092421446
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_11": 527681125
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_12": 1675448705
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_13": -684164864
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_14": -1762572779
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_15": 1603996980
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_16": -193721880
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_17": 778484903
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_18": -1696934361
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_19": -1557005953
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_2": 1882265470
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_20": -1963540320
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_21": 731810325
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_22": 601569355
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_23": -64303171
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_24": 2114043183
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_25": -1354490142
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_26": 48722966
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_27": -1199086311
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_28": 1209421928
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_3": -1549976136
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_4": -17133568
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_5": 1385854705
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_6": 608934411
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_7": -644561520
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_8": 899019399
+      "Character 64x64 Sprite Sheet \u5954\u8DD1\u4FEE\u6539\u7248_9": 1133201150
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
