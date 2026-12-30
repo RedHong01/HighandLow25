@@ -24,3 +24,14 @@
 # Unity crash and backup files
 sysinfo.txt
 ProjectSettings/ProjectVersion.txt.backup-*
+
+# Made again by the tools, or by macOS and Windows themselves.
+._*
+Thumbs.db
+desktop.ini
+/[Mm]emoryCaptures/
+*.slnx
+*.suo
+.vs/
+.idea/
+node_modules/
